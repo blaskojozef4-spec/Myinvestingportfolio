@@ -7,10 +7,11 @@ app = Flask(__name__)
 # --- Portfolio ---------------------------------------------------------------
 portfolio = [
     {'ticker': 'IWM',      'pocet': 36.520244,     'priemerna_cena': 211.06,   'mena': 'USD'},
-    {'ticker': 'XLP',      'pocet': 44.484836,     'priemerna_cena': 75.30,    'mena': 'USD'},
-    {'ticker': 'IVV',      'pocet': 83.79687,      'priemerna_cena': 621.84,   'mena': 'USD'},
-    {'ticker': 'IEMG',     'pocet': 120.6516,      'priemerna_cena': 55.79,    'mena': 'USD'},
-    {'ticker': 'CNDX.L',   'pocet': 2.99,          'priemerna_cena': 1231.72,  'mena': 'USD'},
+    {'ticker': 'XLP',      'pocet': 27.725602,     'priemerna_cena': 75.32,    'mena': 'USD'},
+    {'ticker': 'XLK',      'pocet': 3.471333,      'priemerna_cena': 149.13,    'mena': 'USD'},
+    {'ticker': 'IVV',      'pocet': 83.796871,     'priemerna_cena': 621.84,   'mena': 'USD'},
+    {'ticker': 'IEMG',     'pocet': 120.651603,    'priemerna_cena': 55.79,    'mena': 'USD'},
+    {'ticker': 'CNDX.L',   'pocet': 3.680815,      'priemerna_cena': 1278.72,  'mena': 'USD'},
     {'ticker': 'DTLA.L',   'pocet': 8275.63052713, 'priemerna_cena': 4.4404,   'mena': 'USD'},
     {'ticker': 'DTLA.L',   'pocet': 192.0405,      'priemerna_cena': 4.7417,   'mena': 'USD'},
     {'ticker': 'VWCE.DE',  'pocet': 145.38962679,  'priemerna_cena': 113.16,   'mena': 'EUR'},
@@ -19,19 +20,19 @@ portfolio = [
     {'ticker': 'VWCE.DE',  'pocet': 78.8349,       'priemerna_cena': 152.71,   'mena': 'EUR'},
     {'ticker': 'IS04.DE',  'pocet': 6024.174,      'priemerna_cena': 2.7691,   'mena': 'EUR'},
     {'ticker': 'SEMI.AS',  'pocet': 115.000,       'priemerna_cena': 14.929,   'mena': 'EUR'},
-    {'ticker': 'SXRV.DE',  'pocet': 7.6738,        'priemerna_cena': 1367.96,  'mena': 'EUR'},
+    {'ticker': 'SXRV.DE',  'pocet': 8.3967,        'priemerna_cena': 1369.27,  'mena': 'EUR'},
     {'ticker': 'VGLA.DE',  'pocet': 252.85855901,  'priemerna_cena': 4.3742,   'mena': 'EUR'}, 
     {'ticker': 'VGLA.DE',  'pocet': 521.2565,      'priemerna_cena': 4.2544,   'mena': 'EUR'},
     {'ticker': 'MDO.DE',   'pocet': 2.3189563,     'priemerna_cena': 228.4,    'mena': 'EUR'},
     {'ticker': 'TTD',      'pocet': 8.78143409,    'priemerna_cena': 22.35,    'mena': 'USD'},
-    {'ticker': 'IBKR',     'pocet': 0.6221,        'priemerna_cena': 81.69,    'mena': 'USD'},
-    {'ticker': 'SXRV.DE',  'pocet': 3.0526,        'priemerna_cena': 1417.70,  'mena': 'EUR'},
+    {'ticker': 'IBKR',     'pocet': 0.8788,        'priemerna_cena': 80.17,    'mena': 'USD'},
+    {'ticker': 'SXRV.DE',  'pocet': 4.5041,        'priemerna_cena': 1397.80,  'mena': 'EUR'},
     {'ticker': 'BN',       'pocet': 7.92070238,    'priemerna_cena': 39.93,    'mena': 'USD'},
     {'ticker': 'EGLN.L',   'pocet': 68.951,        'priemerna_cena': 70.7831,  'mena': 'EUR'},
     {'ticker': 'CSU.TO',   'pocet': 0.3048237,     'priemerna_cena': 3025.75,  'mena': 'CAD'},
 ]
 
-CLOSED_PROFIT_USD = 2355.12
+CLOSED_PROFIT_USD = 2635.68
 TOTAL_DIVIDENDS_USD = 13596.42
 
 
