@@ -17,7 +17,7 @@ portfolio = [
     {'ticker': 'BRYN.DE',  'pocet': 13.72,         'priemerna_cena': 404.95,   'mena': 'EUR'},
     {'ticker': 'ABEA.DE',  'pocet': 1.9812,        'priemerna_cena': 261.73,   'mena': 'EUR'},
     {'ticker': 'VWCE.DE',  'pocet': 78.8349,       'priemerna_cena': 152.71,   'mena': 'EUR'},
-    {'ticker': 'IS04.DE',  'pocet': 6376.4975,     'priemerna_cena': 2.7821,   'mena': 'EUR'},
+    {'ticker': 'IS04.DE',  'pocet': 6024.174,      'priemerna_cena': 2.7691,   'mena': 'EUR'},
     {'ticker': 'SEMI.AS',  'pocet': 115.000,       'priemerna_cena': 14.929,   'mena': 'EUR'},
     {'ticker': 'SXRV.DE',  'pocet': 7.6738,        'priemerna_cena': 1367.96,  'mena': 'EUR'},
     {'ticker': 'VGLA.DE',  'pocet': 252.85855901,  'priemerna_cena': 4.3742,   'mena': 'EUR'}, 
@@ -31,7 +31,7 @@ portfolio = [
     {'ticker': 'CSU.TO',   'pocet': 0.3048237,     'priemerna_cena': 3025.75,  'mena': 'CAD'},
 ]
 
-CLOSED_PROFIT_USD = 2418.06
+CLOSED_PROFIT_USD = 2355.12
 TOTAL_DIVIDENDS_USD = 13596.42
 
 
