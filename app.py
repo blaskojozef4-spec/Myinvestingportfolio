@@ -33,7 +33,7 @@ portfolio = [
 ]
 
 CLOSED_PROFIT_USD = 2635.68
-TOTAL_DIVIDENDS_USD = 13596.42
+TOTAL_DIVIDENDS_USD = 13596.72
 
 
 def get_fx_rate(pair: str, fallback: float = 1.0) -> float:
